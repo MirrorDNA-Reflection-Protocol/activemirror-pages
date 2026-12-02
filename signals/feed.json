@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T17:38:28Z",
+  "updated": "2026-12-02T00:36:29Z",
   "signals": [
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "source": "Ars Technica AI",
-      "time": "6d ago",
+      "time": "7d ago",
       "category": "Regulation",
       "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; 7-layer governance stack with Ed25519 signing provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#architecture",
@@ -16,13 +16,27 @@
       }
     },
     {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "source": "TechCrunch AI",
-      "time": "4d ago",
-      "category": "Security",
-      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
+      "title": "A Three-Point Plan for AI Regulation",
+      "source": "Schneier on Security",
+      "time": "12h ago",
+      "category": "Regulation",
+      "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; How MirrorGate enforces compliance by construction provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#compliance",
       "am_link_text": "How MirrorGate enforces compliance by construction",
+      "scores": {
+        "Relevance": 20,
+        "Urgency": 50,
+        "SEO": 43
+      }
+    },
+    {
+      "title": "Building the next cognitive network",
+      "source": "MIT Technology Review",
+      "time": "9h ago",
+      "category": "Security",
+      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by 7-layer governance stack with Ed25519 signing, are emerging as the baseline requirement for regulated deployments.",
+      "am_link": "https://activemirror.ai/#architecture",
+      "am_link_text": "7-layer governance stack with Ed25519 signing",
       "scores": {
         "Relevance": 16,
         "Urgency": 30,
@@ -32,7 +46,7 @@
     {
       "title": "McKinsey says enterprise AI is finally 'on the road to ROI'",
       "source": "The Register AI",
-      "time": "96d ago",
+      "time": "98d ago",
       "category": "Security",
       "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by Enterprise case studies: evidence-gated AI, are emerging as the baseline requirement for regulated deployments.",
       "am_link": "https://activemirror.ai/#work",
@@ -46,7 +60,7 @@
     {
       "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
       "source": "InfoQ AI",
-      "time": "4d ago",
+      "time": "5d ago",
       "category": "Security",
       "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -58,27 +72,27 @@
       }
     },
     {
-      "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models",
+      "title": "30 Startups To Watch: Startups That Caught Our Eye In November 2026",
       "source": "Inc42",
-      "time": "7h ago",
+      "time": "13h ago",
       "category": "Security",
-      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by Enterprise case studies: evidence-gated AI, are emerging as the baseline requirement for regulated deployments.",
-      "am_link": "https://activemirror.ai/#work",
-      "am_link_text": "Enterprise case studies: evidence-gated AI",
+      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
+      "am_link": "https://activemirror.ai/#compliance",
+      "am_link_text": "How MirrorGate enforces compliance by construction",
       "scores": {
         "Relevance": 16,
         "Urgency": 30,
-        "SEO": 43
+        "SEO": 25
       }
     },
     {
-      "title": "Former CJI DY Chandrachud says AI must not decide bail, lays down 5 tests for its use in courts",
+      "title": "TRAI’s new interconnection rules: What a 30% market share will mean for telecom operators",
       "source": "Medianama",
-      "time": "11h ago",
+      "time": "13h ago",
       "category": "Security",
-      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by LexEdge: AI legal research for India, are emerging as the baseline requirement for regulated deployments.",
-      "am_link": "https://lexedge.activemirror.ai",
-      "am_link_text": "LexEdge: AI legal research for India",
+      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by 7-layer governance stack with Ed25519 signing, are emerging as the baseline requirement for regulated deployments.",
+      "am_link": "https://activemirror.ai/#architecture",
+      "am_link_text": "7-layer governance stack with Ed25519 signing",
       "scores": {
         "Relevance": 16,
         "Urgency": 30,
@@ -88,7 +102,7 @@
     {
       "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
       "source": "NIST",
-      "time": "34d ago",
+      "time": "35d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://id.activemirror.ai",
@@ -102,7 +116,7 @@
     {
       "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
       "source": "EU Digital Policy",
-      "time": "5d ago",
+      "time": "6d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. 7-layer governance stack with Ed25519 signing provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://activemirror.ai/#architecture",
@@ -114,9 +128,9 @@
       }
     },
     {
-      "title": "Formal Verification of the Signal Protocol Using AI",
-      "source": "Schneier on Security",
-      "time": "13d ago",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "source": "The Hacker News",
+      "time": "19h ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://id.activemirror.ai",
