@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-06T14:47:58Z",
+  "updated": "2026-12-07T17:44:49Z",
   "signals": [
+    {
+      "title": "CERT-In advisory calls for post-quantum encryption: How does quantum computing threaten modern encryption",
+      "source": "Medianama",
+      "time": "5h ago",
+      "category": "Security",
+      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
+      "am_link": "https://id.activemirror.ai",
+      "am_link_text": "MirrorSeed: Ed25519 cryptographic identity",
+      "scores": {
+        "Relevance": 30,
+        "Urgency": 70,
+        "SEO": 25
+      }
+    },
     {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
       "source": "Schneier on Security",
-      "time": "2d ago",
+      "time": "4d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. How MirrorGate enforces compliance by construction provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -18,7 +32,7 @@
     {
       "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
       "source": "The Hacker News",
-      "time": "3d ago",
+      "time": "4d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://id.activemirror.ai",
@@ -30,23 +44,9 @@
       }
     },
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "source": "TechCrunch AI",
-      "time": "2d ago",
-      "category": "Technology",
-      "insight": "AI infrastructure is shifting toward local-first and edge-native architectures. 7-layer governance stack with Ed25519 signing leverages this trend with inference engines that run on commodity hardware without cloud dependencies.",
-      "am_link": "https://activemirror.ai/#architecture",
-      "am_link_text": "7-layer governance stack with Ed25519 signing",
-      "scores": {
-        "Relevance": 20,
-        "Urgency": 30,
-        "SEO": 25
-      }
-    },
-    {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "source": "Ars Technica AI",
-      "time": "12d ago",
+      "time": "13d ago",
       "category": "Regulation",
       "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; 7-layer governance stack with Ed25519 signing provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#architecture",
@@ -60,7 +60,7 @@
     {
       "title": "A Three-Point Plan for AI Regulation",
       "source": "Schneier on Security",
-      "time": "5d ago",
+      "time": "6d ago",
       "category": "Regulation",
       "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; How MirrorGate enforces compliance by construction provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -74,7 +74,7 @@
     {
       "title": "Rethinking governance for AI at scale",
       "source": "MIT Technology Review",
-      "time": "3d ago",
+      "time": "4d ago",
       "category": "Security",
       "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -86,23 +86,9 @@
       }
     },
     {
-      "title": "Building the next cognitive network",
-      "source": "MIT Technology Review",
-      "time": "4d ago",
-      "category": "Security",
-      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by 7-layer governance stack with Ed25519 signing, are emerging as the baseline requirement for regulated deployments.",
-      "am_link": "https://activemirror.ai/#architecture",
-      "am_link_text": "7-layer governance stack with Ed25519 signing",
-      "scores": {
-        "Relevance": 16,
-        "Urgency": 30,
-        "SEO": 25
-      }
-    },
-    {
       "title": "McKinsey says enterprise AI is finally 'on the road to ROI'",
       "source": "The Register AI",
-      "time": "102d ago",
+      "time": "104d ago",
       "category": "Security",
       "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by Enterprise case studies: evidence-gated AI, are emerging as the baseline requirement for regulated deployments.",
       "am_link": "https://activemirror.ai/#work",
@@ -114,27 +100,27 @@
       }
     },
     {
-      "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
-      "source": "Medianama",
-      "time": "2d ago",
+      "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+      "source": "NIST",
+      "time": "41d ago",
       "category": "Security",
-      "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
-      "am_link": "https://activemirror.ai/#compliance",
-      "am_link_text": "How MirrorGate enforces compliance by construction",
+      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
+      "am_link": "https://id.activemirror.ai",
+      "am_link_text": "MirrorSeed: Ed25519 cryptographic identity",
       "scores": {
-        "Relevance": 16,
+        "Relevance": 15,
         "Urgency": 30,
         "SEO": 25
       }
     },
     {
-      "title": "US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push",
-      "source": "Medianama",
-      "time": "2d ago",
+      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+      "source": "EU Digital Policy",
+      "time": "12d ago",
       "category": "Security",
-      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
-      "am_link": "https://id.activemirror.ai",
-      "am_link_text": "MirrorSeed: Ed25519 cryptographic identity",
+      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. 7-layer governance stack with Ed25519 signing provides the signing infrastructure that post-hoc monitoring cannot replicate.",
+      "am_link": "https://activemirror.ai/#architecture",
+      "am_link_text": "7-layer governance stack with Ed25519 signing",
       "scores": {
         "Relevance": 15,
         "Urgency": 30,
