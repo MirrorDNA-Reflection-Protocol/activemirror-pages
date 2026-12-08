@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-07T17:44:49Z",
+  "updated": "2026-12-08T17:20:40Z",
   "signals": [
     {
-      "title": "CERT-In advisory calls for post-quantum encryption: How does quantum computing threaten modern encryption",
-      "source": "Medianama",
-      "time": "5h ago",
-      "category": "Security",
-      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
-      "am_link": "https://id.activemirror.ai",
-      "am_link_text": "MirrorSeed: Ed25519 cryptographic identity",
+      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+      "source": "InfoQ AI",
+      "time": "7h ago",
+      "category": "Regulation",
+      "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; How MirrorGate enforces compliance by construction provides architectural compliance that satisfies these requirements by construction.",
+      "am_link": "https://activemirror.ai/#compliance",
+      "am_link_text": "How MirrorGate enforces compliance by construction",
       "scores": {
-        "Relevance": 30,
-        "Urgency": 70,
-        "SEO": 25
+        "Relevance": 40,
+        "Urgency": 50,
+        "SEO": 43
       }
     },
     {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
       "source": "Schneier on Security",
-      "time": "4d ago",
+      "time": "5d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. How MirrorGate enforces compliance by construction provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -32,7 +32,7 @@
     {
       "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
       "source": "The Hacker News",
-      "time": "4d ago",
+      "time": "5d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://id.activemirror.ai",
@@ -46,7 +46,7 @@
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "source": "Ars Technica AI",
-      "time": "13d ago",
+      "time": "14d ago",
       "category": "Regulation",
       "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; 7-layer governance stack with Ed25519 signing provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#architecture",
@@ -60,7 +60,7 @@
     {
       "title": "A Three-Point Plan for AI Regulation",
       "source": "Schneier on Security",
-      "time": "6d ago",
+      "time": "7d ago",
       "category": "Regulation",
       "insight": "This regulatory development directly impacts enterprises deploying AI in regulated sectors. Organizations relying on post-hoc compliance face growing exposure; How MirrorGate enforces compliance by construction provides architectural compliance that satisfies these requirements by construction.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -74,7 +74,7 @@
     {
       "title": "Rethinking governance for AI at scale",
       "source": "MIT Technology Review",
-      "time": "4d ago",
+      "time": "5d ago",
       "category": "Security",
       "insight": "Enterprise AI governance gaps continue to widen as deployment outpaces compliance infrastructure. Deterministic audit trails and cryptographic evidence chains, as provided by How MirrorGate enforces compliance by construction, are emerging as the baseline requirement for regulated deployments.",
       "am_link": "https://activemirror.ai/#compliance",
@@ -100,9 +100,23 @@
       }
     },
     {
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "source": "InfoQ AI",
+      "time": "7h ago",
+      "category": "Security",
+      "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. 7-layer governance stack with Ed25519 signing provides the signing infrastructure that post-hoc monitoring cannot replicate.",
+      "am_link": "https://activemirror.ai/#architecture",
+      "am_link_text": "7-layer governance stack with Ed25519 signing",
+      "scores": {
+        "Relevance": 15,
+        "Urgency": 30,
+        "SEO": 25
+      }
+    },
+    {
       "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
       "source": "NIST",
-      "time": "41d ago",
+      "time": "42d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. MirrorSeed: Ed25519 cryptographic identity provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://id.activemirror.ai",
@@ -116,7 +130,7 @@
     {
       "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
       "source": "EU Digital Policy",
-      "time": "12d ago",
+      "time": "13d ago",
       "category": "Security",
       "insight": "Cryptographic assurance for AI decision trails is moving from best-practice to regulatory requirement. 7-layer governance stack with Ed25519 signing provides the signing infrastructure that post-hoc monitoring cannot replicate.",
       "am_link": "https://activemirror.ai/#architecture",
